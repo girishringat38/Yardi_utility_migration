@@ -1,0 +1,167 @@
+body {
+  background-color: #666;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.content {
+  margin-top: 40px;
+  font: normal normal normal 12px/19px Arial, Helvetica, sans-serif;
+  border-right: 3px solid #555;
+  border-bottom: 3px solid #555;
+  background-color: #eee;
+}
+
+.content-width-350 {
+  width: 350px;
+}
+
+.content-width-550 {
+  width: 550px;
+}
+
+.mainComponent {
+  padding: 0px 15px 15px 15px;
+  overflow: auto;
+  display: inline-block;
+  width: -webkit-fill-available;
+}
+
+.subTitle {
+  border-bottom: 1px dashed #338dce;
+  margin-bottom: 10px;
+  color: #074979;
+  font: normal normal bold 12px/19px Arial, Helvetica, sans-serif;
+  padding-bottom: 2px;
+  margin-top: 10px;
+}
+
+.subTitleLeft {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.subTitleLeft.noBorder {
+  border-bottom: none;
+}
+
+.formContent {
+  padding: 10px;
+}
+
+.form_input {
+  display: flex;
+  margin-bottom: 10px;
+}
+
+.form_input_justify_end {
+  justify-content: end;
+}
+
+.form_input > label {
+  margin-right: 12px;
+}
+
+.form_input > input,
+select {
+  border: 1px solid #666;
+  width: 180px;
+}
+
+.form_input_button_bar {
+  background: #d6d5d5;
+  border-top: 1px solid #efefef;
+  padding: 5px 0 5px 0;
+  min-height: 20px;
+}
+
+.form_input_button_bar > button {
+  font-family: system-ui;
+  font-size: 12px;
+  box-shadow: rgba(0, 0, 0, 0.12) 0px 1px 3px, rgba(0, 0, 0, 0.24);
+}
+
+.padding-5 {
+  padding: 5px !important;
+}
+
+.text_align_right {
+  text-align: right !important;
+}
+
+.text_align_center {
+  text-align: center;
+}
+
+.text_align_left {
+  text-align: left;
+}
+
+.bg-none {
+  background-color: inherit !important;
+}
+
+.error_message {
+  background: #f7f7f7;
+  border: 1px solid #ff0000;
+  color: #ff0000;
+  padding: 5px;
+  margin-bottom: 10px;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: sans-serif;
+}
+
+.table th,
+.table td {
+  border: 1px solid #ddd;
+  padding: 8px;
+}
+
+.table th {
+  background-color: #f2f2f2;
+  font-weight: bold;
+  text-align: center;
+}
+
+.modal {
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 70%;
+  overflow: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background-color: #fefefe;
+  margin: auto;
+  padding: 10px;
+  border: 3px solid #888;
+  width: 22%;
+  max-width: 600px;   
+  position: relative; 
+}
+
+.close {
+  color: #aaa;
+  float: right;
+  font-size: 40px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.close:hover,
+.close:focus {
+  color: black;
+  text-decoration: none;
+  cursor: pointer;
+}

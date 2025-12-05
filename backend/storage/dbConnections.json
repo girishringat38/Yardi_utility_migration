@@ -1,0 +1,76 @@
+{
+  "dsDbConnections": {
+    "dtConnectionDetails": [
+      {
+        "Id": "1",
+        "DatabaseName": "orcl/THWAY_LIVE",
+        "DatabaseServer": "192.168.172.28",
+        "DatabaseUId": "THWAY_LIVE~..~Customer=1~..~Property=1~..~Payment=1~..~Maintenance=1",
+        "DatabasePwd": "",
+        "YardiSystemType": "voyager6",
+        "Port": "1521",
+        "DbType": "Oracle"
+      },
+      {
+        "Id": "2",
+        "DatabaseName": "URP60",
+        "DatabaseServer": "10.96.131.153",
+        "DatabaseUId": "sa~..~Customer=1~..~Property=1~..~Payment=1~..~Maintenance=1",
+        "DatabasePwd": "",
+        "YardiSystemType": "voyager6",
+        "Port": "",
+        "DbType": "Sql"
+      },
+      {
+        "Id": "3",
+        "DatabaseName": "URP60_New",
+        "DatabaseServer": "192.168.172.28",
+        "DatabaseUId": "sa~..~Customer=1~..~Property=1~..~Payment=1~..~Maintenance=1",
+        "DatabasePwd": "",
+        "YardiSystemType": "voyager6",
+        "Port": "",
+        "DbType": "Sql"
+      },
+      {
+        "Id": "4",
+        "DatabaseName": "atwood",
+        "DatabaseServer": "192.168.172.28",
+        "DatabaseUId": "psi~..~Customer=1~..~Property=1~..~Payment=1~..~Maintenance=1",
+        "DatabasePwd": "",
+        "YardiSystemType": "voyager",
+        "Port": "",
+        "DbType": "sql"
+      },
+      {
+        "Id": "5",
+        "DatabaseName": "yardi",
+        "DatabaseServer": "35.236.100.58",
+        "DatabaseUId": "admin~..~Customer=1~..~Property=1~..~Payment=1~..~Maintenance=1",
+        "DatabasePwd": "",
+        "YardiSystemType": "voyager",
+        "Port": "",
+        "DbType": "sql"
+      },
+      {
+        "Id": 6,
+        "DatabaseName": "U2552928",
+        "DatabaseServer": "10.69.196.190",
+        "DatabaseUId": "sa",
+        "DatabasePwd": "%Q2w3e4",
+        "YardiSystemType": "voyager",
+        "Port": "",
+        "DbType": "sql"
+      },
+      {
+        "Id": 7,
+        "DatabaseName": "CampusUDS",
+        "DatabaseServer": "10.96.139.228",
+        "DatabaseUId": "sa",
+        "DatabasePwd": "%Q2w3e4",
+        "YardiSystemType": "voyager",
+        "Port": "",
+        "DbType": "sql"
+      }
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+.title {
+  background-color: #39a2d8;
+  color: #eee;
+  text-align: right;
+  padding: 5px 15px 5px 15px;
+  font: normal normal bold 14px/19px Arial, Helvetica, sans-serif;
+  letter-spacing: 1px;
+  border-top: 1px solid #57bced;
+  border-bottom: 1px solid #2b8bba;
+  width: -webkit-fill-available;
+}
+
+.logo {
+  position: relative;
+  top: -25px;
+  z-index: 103;
+  float: left;
+  display: block;
+}
