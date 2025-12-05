@@ -1,7 +1,7 @@
 // Customer DTO classes converted from .NET to Node.js
 // Import existing classes from other files
 const { authentication, cleanInput, formatDate } = require('../../../utils/common');
-const { ResultStatus, PsString } = require('../Payments/CPaymentsWsdlItemsDto');
+
 
 // Additional utility classes
 class CommonMethods {
