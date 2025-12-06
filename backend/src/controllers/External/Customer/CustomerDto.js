@@ -1,9 +1,7 @@
-// Customer DTO classes converted from .NET to Node.js
-// Import existing classes from other files
+
 const { authentication, cleanInput, formatDate } = require('../../../utils/common');
 
 
-// Additional utility classes
 class CommonMethods {
     static CleanInput(input) {
         if (input === null || input === undefined) return '';
@@ -11,7 +9,6 @@ class CommonMethods {
     }
 }
 
-// Define missing classes
 class resultStatus {
     constructor() {
         this.messages = '';
