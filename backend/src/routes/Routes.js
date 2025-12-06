@@ -79,10 +79,7 @@ router.post(
   DiagnosticsController.getMappingDataService
 );
 
-router.post(
-  "/Yardi/payments/getChargeCodesService",
-  PaymentController.getChargeCodesService
-);
+
 
 router.put(
   "/internal/update-config", 
